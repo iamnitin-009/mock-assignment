@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Menu Pricing</title>
+    <!-- Internal CSS: Yahan hum general styling define kar rahe hain -->
+    <style>
+        body {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            background-color: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .menu-container {
+            display: flex;
+            flex-wrap: wrap; /* Mobile pe wrap ho jayega */
+            gap: 20px;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .menu-card {
+            background-color: #e0e0e0; /* Image jaisa grey background */
+            border-radius: 8px;
+            width: 300px;
+            text-align: center;
+            padding: 40px 20px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .menu-card:hover {
+            transform: translateY(-5px); /* Hover karne pe thoda upar uthega */
+        }
+
+        .category-title {
+            font-family: 'Courier New', Courier, monospace; /* Image jaisa font */
+            font-weight: bold;
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        .price {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin: 10px 0;
+            display: flex;
+            justify-content: center;
+            align-items: baseline;
+        }
+
+        .duration {
+            font-size: 1rem;
+            color: #666;
+            font-weight: normal;
+        }
+
+        .items-list {
+            list-style: none;
+            padding: 0;
+            margin: 30px 0;
+            text-align: left;
+            display: inline-block; /* List ko center mein align karne ke liye */
+        }
+
+        .items-list li {
+            margin-bottom: 12px;
+            font-size: 0.95rem;
+            color: #444;
+            display: flex;
+            align-items: center;
+        }
+
+        /* Checkmark icon styling */
+        .icon {
+            margin-right: 10px;
+        }
+
+        .check {
+            color: green;
+        }
+
+        .cross {
+            color: red;
+        }
+
+        /* Button base style (Internal) */
+        .order-btn {
+            border: none;
+            padding: 12px 30px;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+            color: white;
+            font-size: 0.9rem;
+            transition: background-color 0.2s;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="menu-container">
+        
+        <!-- Card 1: Basic Option -->
+        <div class="menu-card">
+            <div class="category-title">Snack Box</div>
+            <div class="price">
+                ₹199<span class="duration">/combo</span>
+            </div>
+            
+            <ul class="items-list">
+                <!-- Inline CSS example: Specific font weight for items -->
+                <li style="font-weight: 500;"><span class="icon check">✔</span> 1 Veg Burger</li>
+                <li><span class="icon check">✔</span> Regular Fries</li>
+                <li><span class="icon cross">✘</span> No Drink</li>
+                <li><span class="icon cross">✘</span> No Dessert</li>
+            </ul>
+
+            <!-- Inline CSS: Button color specific to this card -->
+            <button class="order-btn" style="background-color: #d32f2f;">Order Now</button>
+        </div>
+
+        <!-- Card 2: Standard Option (Highlighted a bit) -->
+        <!-- Inline CSS: Scaling transform directly on element for emphasis -->
+        <div class="menu-card" style="transform: scale(1.05); border: 2px solid #ccc;">
+            <div class="category-title">Lunch Meal</div>
+            <div class="price">
+                ₹349<span class="duration">/combo</span>
+            </div>
+            
+            <ul class="items-list">
+                <li style="font-weight: bold;"><span class="icon check">✔</span> 2 Cheese Burgers</li>
+                <li><span class="icon check">✔</span> Large Fries</li>
+                <li><span class="icon check">✔</span> 1 Soft Drink</li>
+                <li><span class="icon cross">✘</span> No Dessert</li>
+            </ul>
+
+            <!-- Inline CSS: Button color -->
+            <button class="order-btn" style="background-color: #c62828;">Order Now</button>
+        </div>
+
+        <!-- Card 3: Premium Option -->
+        <div class="menu-card">
+            <div class="category-title">Family Feast</div>
+            <div class="price">
+                ₹699<span class="duration">/combo</span>
+            </div>
+            
+            <ul class="items-list">
+                <li style="font-weight: 500;"><span class="icon check">✔</span> 4 Chicken Burgers</li>
+                <li><span class="icon check">✔</span> 2 Large Fries</li>
+                <li><span class="icon check">✔</span> 4 Soft Drinks</li>
+                <li><span class="icon check">✔</span> 2 Chocolate Sundaes</li>
+            </ul>
+
+            <!-- Inline CSS: Button color -->
+            <button class="order-btn" style="background-color: #b71c1c;">Order Now</button>
+        </div>
+
+    </div>
+
+</body>
+</html>
